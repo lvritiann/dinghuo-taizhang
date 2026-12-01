@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-30T23:29:51.274Z",
+  "updatedAt": "2026-12-01T08:32:07.729Z",
   "source": "kdocs",
-  "today": "2026-11-30",
+  "today": "2026-12-01",
   "products": [
     {
       "capQty": 0,
@@ -9729,12 +9729,29 @@
       "supplier": "天易蓝",
       "ts": "2026-11-25 11:06",
       "unit": "桶"
+    },
+    {
+      "by": "南沙",
+      "diff": 0,
+      "note": "",
+      "product": "红牛维生素功能饮料（天天）",
+      "qtyGot": 2400,
+      "qtyShould": 2400,
+      "reason": "",
+      "row": 64,
+      "site": "南沙",
+      "spec": "1*24",
+      "store": "南沙",
+      "supplier": "天天",
+      "ts": "2026-12-01 16:31",
+      "unit": "瓶"
     }
   ],
   "tobacco": [],
   "expiring": [],
   "missingSheets": [],
   "recentCids": [
+    "a:cmx4fuiuv1c0jf2",
     "cmww57q3c8ehy9d",
     "cmww4re1heca3is",
     "cmww4re1h9o1wta",
