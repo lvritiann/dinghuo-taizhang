@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03T13:39:08.572Z",
+  "updatedAt": "2026-12-04T04:32:52.236Z",
   "source": "kdocs",
-  "today": "2026-12-03",
+  "today": "2026-12-04",
   "products": [
     {
       "capQty": 0,
@@ -9761,12 +9761,29 @@
       "supplier": "天天",
       "ts": "2026-12-01 16:36",
       "unit": "瓶"
+    },
+    {
+      "by": "南沙",
+      "diff": 0,
+      "note": "",
+      "product": "壳牌喜力HX7+ 5W40",
+      "qtyGot": 12,
+      "qtyShould": 12,
+      "reason": "",
+      "row": 66,
+      "site": "南沙",
+      "spec": "1L",
+      "store": "南沙",
+      "supplier": "天朗尚品",
+      "ts": "2026-12-04 12:32",
+      "unit": "桶"
     }
   ],
   "tobacco": [],
   "expiring": [],
   "missingSheets": [],
   "recentCids": [
+    "a:cmx8hmg8tklu02m",
     "a:cmx4fuiuv1c0jf2",
     "cmww57q3c8ehy9d",
     "cmww4re1heca3is",
