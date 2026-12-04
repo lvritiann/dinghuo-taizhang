@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:26:30.155Z",
+  "updatedAt": "2026-12-04T09:53:03.192Z",
   "source": "kdocs",
   "today": "2026-12-04",
   "products": [
@@ -9793,12 +9793,29 @@
       "supplier": "天朗尚品",
       "ts": "2026-12-04 12:38",
       "unit": "桶"
+    },
+    {
+      "by": "南沙",
+      "diff": 0,
+      "note": "",
+      "product": "壳牌劲霸 R4 15W40",
+      "qtyGot": 6,
+      "qtyShould": 6,
+      "reason": "",
+      "row": 68,
+      "site": "南沙",
+      "spec": "4L",
+      "store": "南沙",
+      "supplier": "天朗尚品",
+      "ts": "2026-12-04 17:53",
+      "unit": "桶"
     }
   ],
   "tobacco": [],
   "expiring": [],
   "missingSheets": [],
   "recentCids": [
+    "a:cmx8t27b1hkfnbd",
     "a:cmx8hoqzzrfjxj7",
     "a:cmx8hmg8tklu02m",
     "a:cmx4fuiuv1c0jf2",
