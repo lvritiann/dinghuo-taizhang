@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:53:03.192Z",
+  "updatedAt": "2026-12-04T17:13:20.534Z",
   "source": "kdocs",
   "today": "2026-12-04",
   "products": [
@@ -9808,6 +9808,22 @@
       "store": "南沙",
       "supplier": "天朗尚品",
       "ts": "2026-12-04 17:53",
+      "unit": "桶"
+    },
+    {
+      "by": "南沙",
+      "diff": 0,
+      "note": "",
+      "product": "玻璃水-20#",
+      "qtyGot": 120,
+      "qtyShould": 120,
+      "reason": "",
+      "row": 69,
+      "site": "南沙",
+      "spec": "2L",
+      "store": "南沙",
+      "supplier": "天易蓝",
+      "ts": "2026-12-04 17:57",
       "unit": "桶"
     }
   ],
