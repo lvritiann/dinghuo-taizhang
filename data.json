@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:32:52.236Z",
+  "updatedAt": "2026-12-04T04:38:05.518Z",
   "source": "kdocs",
   "today": "2026-12-04",
   "products": [
@@ -9777,12 +9777,29 @@
       "supplier": "天朗尚品",
       "ts": "2026-12-04 12:32",
       "unit": "桶"
+    },
+    {
+      "by": "南沙",
+      "diff": 0,
+      "note": "",
+      "product": "壳牌防冻液-绿色 -45℃",
+      "qtyGot": 12,
+      "qtyShould": 12,
+      "reason": "",
+      "row": 67,
+      "site": "南沙",
+      "spec": "4KG",
+      "store": "南沙",
+      "supplier": "天朗尚品",
+      "ts": "2026-12-04 12:38",
+      "unit": "桶"
     }
   ],
   "tobacco": [],
   "expiring": [],
   "missingSheets": [],
   "recentCids": [
+    "a:cmx8hoqzzrfjxj7",
     "a:cmx8hmg8tklu02m",
     "a:cmx4fuiuv1c0jf2",
     "cmww57q3c8ehy9d",
