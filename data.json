@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:56:05.906Z",
+  "updatedAt": "2026-12-10T01:19:28.577Z",
   "source": "kdocs",
   "today": "2026-12-10",
   "products": [
@@ -3790,6 +3790,19 @@
       "unit": "瓶"
     },
     {
+      "amount": 6883.2,
+      "date": "2026-12-10",
+      "expireDate": "",
+      "note": "",
+      "price": 4.78,
+      "product": "红牛维生素功能饮料（天天）",
+      "qty": 1440,
+      "spec": "1*24",
+      "store": "宁陕",
+      "supplier": "天天",
+      "unit": "瓶"
+    },
+    {
       "amount": 1440,
       "date": "2026-10-16",
       "expireDate": "",
@@ -6176,12 +6189,12 @@
       "usedQty": 2380
     },
     {
-      "balQty": -5755,
+      "balQty": -7195,
       "capAmt": 0,
       "capQty": 0,
       "full": false,
       "low": false,
-      "orderCount": 13,
+      "orderCount": 14,
       "pct": 0,
       "price": 4.78,
       "product": "红牛维生素功能饮料（天天）",
@@ -6189,8 +6202,8 @@
       "spec": "1*24",
       "supplier": "天天",
       "unit": "瓶",
-      "usedAmt": 43450.2,
-      "usedQty": 5755
+      "usedAmt": 50333.4,
+      "usedQty": 7195
     },
     {
       "balQty": -60,
@@ -8686,16 +8699,16 @@
       "usedAmt": 0
     },
     {
-      "balAmt": -58937.6,
+      "balAmt": -65820.8,
       "capAmt": 0,
       "full": false,
-      "lastDate": "2026-11-25",
+      "lastDate": "2026-12-10",
       "low": false,
-      "orderCount": 27,
+      "orderCount": 28,
       "pct": 0,
       "productCount": 2,
       "supplier": "天天",
-      "usedAmt": 58937.6
+      "usedAmt": 65820.8
     },
     {
       "balAmt": -2160,
@@ -9896,6 +9909,7 @@
   "expiring": [],
   "missingSheets": [],
   "recentCids": [
+    "cmxgvcupx913n28",
     "cmxgugkadndieo3",
     "cmxgugkadgrq2sg",
     "cmxgugkadsp6ns1",
