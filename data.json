@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:15:10.528Z",
+  "updatedAt": "2026-12-10T10:23:36.053Z",
   "source": "kdocs",
   "today": "2026-12-10",
   "products": [
@@ -4672,6 +4672,32 @@
       "store": "宁陕",
       "supplier": "天易蓝",
       "unit": "桶"
+    },
+    {
+      "amount": 8678.4,
+      "date": "2026-12-10",
+      "expireDate": "",
+      "note": "",
+      "price": 3.616,
+      "product": "玻璃水-20#",
+      "qty": 2400,
+      "spec": "2L",
+      "store": "秦岭",
+      "supplier": "天易蓝",
+      "unit": "桶"
+    },
+    {
+      "amount": 6011.6,
+      "date": "2026-12-10",
+      "expireDate": "",
+      "note": "",
+      "price": 15.029,
+      "product": "尿素PE",
+      "qty": 400,
+      "spec": "",
+      "store": "秦岭",
+      "supplier": "天易蓝",
+      "unit": "桶"
     }
   ],
   "productBal": [
@@ -8586,12 +8612,12 @@
       "usedQty": 10
     },
     {
-      "balQty": -5070,
+      "balQty": -7470,
       "capAmt": 0,
       "capQty": 0,
       "full": false,
       "low": false,
-      "orderCount": 19,
+      "orderCount": 20,
       "pct": 0,
       "price": 3.616,
       "product": "玻璃水-20#",
@@ -8599,16 +8625,16 @@
       "spec": "2L",
       "supplier": "天易蓝",
       "unit": "桶",
-      "usedAmt": 15223.36,
-      "usedQty": 5070
+      "usedAmt": 23901.76,
+      "usedQty": 7470
     },
     {
-      "balQty": -4350,
+      "balQty": -4750,
       "capAmt": 0,
       "capQty": 0,
       "full": false,
       "low": false,
-      "orderCount": 14,
+      "orderCount": 15,
       "pct": 0,
       "price": 15.029,
       "product": "尿素PE",
@@ -8616,8 +8642,8 @@
       "spec": "",
       "supplier": "天易蓝",
       "unit": "桶",
-      "usedAmt": 65376.15,
-      "usedQty": 4350
+      "usedAmt": 71387.75,
+      "usedQty": 4750
     },
     {
       "balQty": -7305,
@@ -8735,16 +8761,16 @@
       "usedAmt": 0
     },
     {
-      "balAmt": -187931.96,
+      "balAmt": -202621.96,
       "capAmt": 0,
       "full": false,
       "lastDate": "2026-12-10",
       "low": false,
-      "orderCount": 65,
+      "orderCount": 67,
       "pct": 0,
       "productCount": 4,
       "supplier": "天易蓝",
-      "usedAmt": 187931.96
+      "usedAmt": 202621.96
     }
   ],
   "catCaps": [
@@ -9909,6 +9935,8 @@
   "expiring": [],
   "missingSheets": [],
   "recentCids": [
+    "cmxheshl3y79nvn",
+    "cmxheshl3rcnk8q",
     "cmxgvcupx913n28",
     "cmxgugkadndieo3",
     "cmxgugkadgrq2sg",
