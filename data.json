@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:50:04.134Z",
+  "updatedAt": "2026-12-10T00:56:05.906Z",
   "source": "kdocs",
   "today": "2026-12-10",
   "products": [
@@ -3387,6 +3387,58 @@
       "unit": "桶"
     },
     {
+      "amount": 904,
+      "date": "2026-12-10",
+      "expireDate": "",
+      "note": "",
+      "price": 45.2,
+      "product": "壳牌防冻液-红色 -45℃",
+      "qty": 20,
+      "spec": "4KG",
+      "store": "宁陕",
+      "supplier": "天朗尚品",
+      "unit": "桶"
+    },
+    {
+      "amount": 1084.8,
+      "date": "2026-12-10",
+      "expireDate": "",
+      "note": "",
+      "price": 45.2,
+      "product": "壳牌防冻液-绿色 -45℃",
+      "qty": 24,
+      "spec": "4KG",
+      "store": "宁陕",
+      "supplier": "天朗尚品",
+      "unit": "桶"
+    },
+    {
+      "amount": 1853.2,
+      "date": "2026-12-10",
+      "expireDate": "",
+      "note": "",
+      "price": 92.66,
+      "product": "壳牌劲霸 R3 15W40",
+      "qty": 20,
+      "spec": "4L",
+      "store": "宁陕",
+      "supplier": "天朗尚品",
+      "unit": "桶"
+    },
+    {
+      "amount": 1500.64,
+      "date": "2026-12-10",
+      "expireDate": "",
+      "note": "",
+      "price": 93.79,
+      "product": "壳牌劲霸 R4 15W40",
+      "qty": 16,
+      "spec": "4L",
+      "store": "宁陕",
+      "supplier": "天朗尚品",
+      "unit": "桶"
+    },
+    {
       "amount": 73.4,
       "date": "2026-10-10",
       "expireDate": "",
@@ -4815,12 +4867,12 @@
       "usedQty": 0
     },
     {
-      "balQty": -42,
+      "balQty": -62,
       "capAmt": 0,
       "capQty": 0,
       "full": false,
       "low": false,
-      "orderCount": 4,
+      "orderCount": 5,
       "pct": 0,
       "price": 92.66,
       "product": "壳牌劲霸 R3 15W40",
@@ -4828,8 +4880,8 @@
       "spec": "4L",
       "supplier": "天朗尚品",
       "unit": "桶",
-      "usedAmt": 3891.72,
-      "usedQty": 42
+      "usedAmt": 5744.92,
+      "usedQty": 62
     },
     {
       "balQty": -8,
@@ -4866,12 +4918,12 @@
       "usedQty": 0
     },
     {
-      "balQty": -10,
+      "balQty": -26,
       "capAmt": 0,
       "capQty": 0,
       "full": false,
       "low": false,
-      "orderCount": 2,
+      "orderCount": 3,
       "pct": 0,
       "price": 93.79,
       "product": "壳牌劲霸 R4 15W40",
@@ -4879,8 +4931,8 @@
       "spec": "4L",
       "supplier": "天朗尚品",
       "unit": "桶",
-      "usedAmt": 937.9,
-      "usedQty": 10
+      "usedAmt": 2438.54,
+      "usedQty": 26
     },
     {
       "balQty": -4,
@@ -5087,24 +5139,7 @@
       "usedQty": 72
     },
     {
-      "balQty": -78,
-      "capAmt": 0,
-      "capQty": 0,
-      "full": false,
-      "low": false,
-      "orderCount": 8,
-      "pct": 0,
-      "price": 45.2,
-      "product": "壳牌防冻液-红色 -45℃",
-      "shelf": 0,
-      "spec": "4KG",
-      "supplier": "天朗尚品",
-      "unit": "桶",
-      "usedAmt": 3525.6,
-      "usedQty": 78
-    },
-    {
-      "balQty": -100,
+      "balQty": -98,
       "capAmt": 0,
       "capQty": 0,
       "full": false,
@@ -5112,13 +5147,30 @@
       "orderCount": 9,
       "pct": 0,
       "price": 45.2,
+      "product": "壳牌防冻液-红色 -45℃",
+      "shelf": 0,
+      "spec": "4KG",
+      "supplier": "天朗尚品",
+      "unit": "桶",
+      "usedAmt": 4429.6,
+      "usedQty": 98
+    },
+    {
+      "balQty": -124,
+      "capAmt": 0,
+      "capQty": 0,
+      "full": false,
+      "low": false,
+      "orderCount": 10,
+      "pct": 0,
+      "price": 45.2,
       "product": "壳牌防冻液-绿色 -45℃",
       "shelf": 0,
       "spec": "4KG",
       "supplier": "天朗尚品",
       "unit": "桶",
-      "usedAmt": 4520,
-      "usedQty": 100
+      "usedAmt": 5604.8,
+      "usedQty": 124
     },
     {
       "balQty": 0,
@@ -8598,16 +8650,16 @@
       "usedAmt": 0
     },
     {
-      "balAmt": -36336.28,
+      "balAmt": -41678.92,
       "capAmt": 0,
       "full": false,
-      "lastDate": "2026-11-25",
+      "lastDate": "2026-12-10",
       "low": false,
-      "orderCount": 42,
+      "orderCount": 46,
       "pct": 0,
       "productCount": 19,
       "supplier": "天朗尚品",
-      "usedAmt": 36336.28
+      "usedAmt": 41678.92
     },
     {
       "balAmt": 0,
@@ -9844,6 +9896,10 @@
   "expiring": [],
   "missingSheets": [],
   "recentCids": [
+    "cmxgugkadndieo3",
+    "cmxgugkadgrq2sg",
+    "cmxgugkadsp6ns1",
+    "cmxgugkadvn9ivo",
     "cmxgub0yygyrd9a",
     "a:cmx8t27b1hkfnbd",
     "a:cmx8hoqzzrfjxj7",
