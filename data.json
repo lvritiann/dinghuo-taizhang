@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-10T17:02:38.793Z",
+  "updatedAt": "2026-12-11T07:59:20.111Z",
   "source": "kdocs",
-  "today": "2026-12-10",
+  "today": "2026-12-11",
   "products": [
     {
       "capQty": 0,
@@ -3439,6 +3439,32 @@
       "unit": "桶"
     },
     {
+      "amount": 361.6,
+      "date": "2026-12-11",
+      "expireDate": "",
+      "note": "",
+      "price": 45.2,
+      "product": "壳牌防冻液-红色 -45℃",
+      "qty": 8,
+      "spec": "4KG",
+      "store": "韩城",
+      "supplier": "天朗尚品",
+      "unit": "桶"
+    },
+    {
+      "amount": 361.6,
+      "date": "2026-12-11",
+      "expireDate": "",
+      "note": "",
+      "price": 45.2,
+      "product": "壳牌防冻液-绿色 -45℃",
+      "qty": 8,
+      "spec": "4KG",
+      "store": "韩城",
+      "supplier": "天朗尚品",
+      "unit": "桶"
+    },
+    {
       "amount": 73.4,
       "date": "2026-10-10",
       "expireDate": "",
@@ -5178,24 +5204,7 @@
       "usedQty": 72
     },
     {
-      "balQty": -98,
-      "capAmt": 0,
-      "capQty": 0,
-      "full": false,
-      "low": false,
-      "orderCount": 9,
-      "pct": 0,
-      "price": 45.2,
-      "product": "壳牌防冻液-红色 -45℃",
-      "shelf": 0,
-      "spec": "4KG",
-      "supplier": "天朗尚品",
-      "unit": "桶",
-      "usedAmt": 4429.6,
-      "usedQty": 98
-    },
-    {
-      "balQty": -124,
+      "balQty": -106,
       "capAmt": 0,
       "capQty": 0,
       "full": false,
@@ -5203,13 +5212,30 @@
       "orderCount": 10,
       "pct": 0,
       "price": 45.2,
+      "product": "壳牌防冻液-红色 -45℃",
+      "shelf": 0,
+      "spec": "4KG",
+      "supplier": "天朗尚品",
+      "unit": "桶",
+      "usedAmt": 4791.2,
+      "usedQty": 106
+    },
+    {
+      "balQty": -132,
+      "capAmt": 0,
+      "capQty": 0,
+      "full": false,
+      "low": false,
+      "orderCount": 11,
+      "pct": 0,
+      "price": 45.2,
       "product": "壳牌防冻液-绿色 -45℃",
       "shelf": 0,
       "spec": "4KG",
       "supplier": "天朗尚品",
       "unit": "桶",
-      "usedAmt": 5604.8,
-      "usedQty": 124
+      "usedAmt": 5966.4,
+      "usedQty": 132
     },
     {
       "balQty": 0,
@@ -8689,16 +8715,16 @@
       "usedAmt": 0
     },
     {
-      "balAmt": -41678.92,
+      "balAmt": -42402.12,
       "capAmt": 0,
       "full": false,
-      "lastDate": "2026-12-10",
+      "lastDate": "2026-12-11",
       "low": false,
-      "orderCount": 46,
+      "orderCount": 48,
       "pct": 0,
       "productCount": 19,
       "supplier": "天朗尚品",
-      "usedAmt": 41678.92
+      "usedAmt": 42402.12
     },
     {
       "balAmt": 0,
@@ -9935,6 +9961,8 @@
   "expiring": [],
   "missingSheets": [],
   "recentCids": [
+    "cmxip2vl4wb1a5x",
+    "cmxip2vl4si6shc",
     "cmxheshl3y79nvn",
     "cmxheshl3rcnk8q",
     "cmxgvcupx913n28",
