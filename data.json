@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:59:20.111Z",
+  "updatedAt": "2026-12-11T08:05:53.777Z",
   "source": "kdocs",
   "today": "2026-12-11",
   "products": [
@@ -3829,6 +3829,19 @@
       "unit": "瓶"
     },
     {
+      "amount": 9177.6,
+      "date": "2026-12-11",
+      "expireDate": "",
+      "note": "",
+      "price": 4.78,
+      "product": "红牛维生素功能饮料（天天）",
+      "qty": 1920,
+      "spec": "1*24",
+      "store": "韩城东",
+      "supplier": "天天",
+      "unit": "瓶"
+    },
+    {
       "amount": 1440,
       "date": "2026-10-16",
       "expireDate": "",
@@ -6241,12 +6254,12 @@
       "usedQty": 2380
     },
     {
-      "balQty": -7195,
+      "balQty": -9115,
       "capAmt": 0,
       "capQty": 0,
       "full": false,
       "low": false,
-      "orderCount": 14,
+      "orderCount": 15,
       "pct": 0,
       "price": 4.78,
       "product": "红牛维生素功能饮料（天天）",
@@ -6254,8 +6267,8 @@
       "spec": "1*24",
       "supplier": "天天",
       "unit": "瓶",
-      "usedAmt": 50333.4,
-      "usedQty": 7195
+      "usedAmt": 59511,
+      "usedQty": 9115
     },
     {
       "balQty": -60,
@@ -8751,16 +8764,16 @@
       "usedAmt": 0
     },
     {
-      "balAmt": -65820.8,
+      "balAmt": -74998.4,
       "capAmt": 0,
       "full": false,
-      "lastDate": "2026-12-10",
+      "lastDate": "2026-12-11",
       "low": false,
-      "orderCount": 28,
+      "orderCount": 29,
       "pct": 0,
       "productCount": 2,
       "supplier": "天天",
-      "usedAmt": 65820.8
+      "usedAmt": 74998.4
     },
     {
       "balAmt": -2160,
@@ -9961,6 +9974,7 @@
   "expiring": [],
   "missingSheets": [],
   "recentCids": [
+    "cmxip6303lre41t",
     "cmxip2vl4wb1a5x",
     "cmxip2vl4si6shc",
     "cmxheshl3y79nvn",
