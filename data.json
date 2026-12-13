@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-12T17:06:05.413Z",
+  "updatedAt": "2026-12-13T00:12:29.534Z",
   "source": "kdocs",
-  "today": "2026-12-12",
+  "today": "2026-12-13",
   "products": [
     {
       "capQty": 0,
@@ -9968,12 +9968,29 @@
       "supplier": "天易蓝",
       "ts": "2026-12-04 17:57",
       "unit": "桶"
+    },
+    {
+      "by": "玉华宫西",
+      "diff": 0,
+      "note": "",
+      "product": "玻璃水-20#",
+      "qtyGot": 120,
+      "qtyShould": 120,
+      "reason": "",
+      "row": 70,
+      "site": "玉华宫",
+      "spec": "2L",
+      "store": "玉华宫西",
+      "supplier": "天易蓝",
+      "ts": "2026-12-13 08:12",
+      "unit": "桶"
     }
   ],
   "tobacco": [],
   "expiring": [],
   "missingSheets": [],
   "recentCids": [
+    "a:cmxl3aagjy6xkmk",
     "cmxip6303lre41t",
     "cmxip2vl4wb1a5x",
     "cmxip2vl4si6shc",
