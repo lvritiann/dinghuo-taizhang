@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:22:11.897Z",
+  "updatedAt": "2026-12-14T23:59:07.610Z",
   "source": "kdocs",
   "today": "2026-12-14",
   "products": [
@@ -4750,6 +4750,19 @@
       "store": "玉华宫东",
       "supplier": "天易蓝",
       "unit": "桶"
+    },
+    {
+      "amount": 5876,
+      "date": "2026-12-15",
+      "expireDate": "",
+      "note": "",
+      "price": 14.69,
+      "product": "尿素PET",
+      "qty": 400,
+      "spec": "",
+      "store": "南沙",
+      "supplier": "天易蓝",
+      "unit": "桶"
     }
   ],
   "productBal": [
@@ -8698,12 +8711,12 @@
       "usedQty": 4750
     },
     {
-      "balQty": -7305,
+      "balQty": -7705,
       "capAmt": 0,
       "capQty": 0,
       "full": false,
       "low": false,
-      "orderCount": 31,
+      "orderCount": 32,
       "pct": 0,
       "price": 14.69,
       "product": "尿素PET",
@@ -8711,8 +8724,8 @@
       "spec": "",
       "supplier": "天易蓝",
       "unit": "桶",
-      "usedAmt": 107310.45,
-      "usedQty": 7305
+      "usedAmt": 113186.45,
+      "usedQty": 7705
     }
   ],
   "supplierBal": [
@@ -8813,16 +8826,16 @@
       "usedAmt": 0
     },
     {
-      "balAmt": -204357.64,
+      "balAmt": -210233.64,
       "capAmt": 0,
       "full": false,
-      "lastDate": "2026-12-14",
+      "lastDate": "2026-12-15",
       "low": false,
-      "orderCount": 68,
+      "orderCount": 69,
       "pct": 0,
       "productCount": 4,
       "supplier": "天易蓝",
-      "usedAmt": 204357.64
+      "usedAmt": 210233.64
     }
   ],
   "catCaps": [
@@ -10003,6 +10016,7 @@
   "expiring": [],
   "missingSheets": [],
   "recentCids": [
+    "cmxnxorjci0cp89",
     "cmxmr69tj0lzoml",
     "a:cmxl3aagjy6xkmk",
     "cmxip6303lre41t",
