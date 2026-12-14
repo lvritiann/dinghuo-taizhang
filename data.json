@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T02:03:11.473Z",
+  "updatedAt": "2026-12-14T04:09:01.080Z",
   "source": "kdocs",
   "today": "2026-12-14",
   "products": [
@@ -4737,6 +4737,19 @@
       "store": "秦岭",
       "supplier": "天易蓝",
       "unit": "桶"
+    },
+    {
+      "amount": 1735.68,
+      "date": "2026-12-14",
+      "expireDate": "",
+      "note": "",
+      "price": 3.616,
+      "product": "玻璃水-20#",
+      "qty": 480,
+      "spec": "2L",
+      "store": "玉华宫东",
+      "supplier": "天易蓝",
+      "unit": "桶"
     }
   ],
   "productBal": [
@@ -8651,12 +8664,12 @@
       "usedQty": 10
     },
     {
-      "balQty": -7470,
+      "balQty": -7950,
       "capAmt": 0,
       "capQty": 0,
       "full": false,
       "low": false,
-      "orderCount": 20,
+      "orderCount": 21,
       "pct": 0,
       "price": 3.616,
       "product": "玻璃水-20#",
@@ -8664,8 +8677,8 @@
       "spec": "2L",
       "supplier": "天易蓝",
       "unit": "桶",
-      "usedAmt": 23901.76,
-      "usedQty": 7470
+      "usedAmt": 25637.44,
+      "usedQty": 7950
     },
     {
       "balQty": -4750,
@@ -8800,16 +8813,16 @@
       "usedAmt": 0
     },
     {
-      "balAmt": -202621.96,
+      "balAmt": -204357.64,
       "capAmt": 0,
       "full": false,
-      "lastDate": "2026-12-10",
+      "lastDate": "2026-12-14",
       "low": false,
-      "orderCount": 67,
+      "orderCount": 68,
       "pct": 0,
       "productCount": 4,
       "supplier": "天易蓝",
-      "usedAmt": 202621.96
+      "usedAmt": 204357.64
     }
   ],
   "catCaps": [
@@ -9990,6 +10003,7 @@
   "expiring": [],
   "missingSheets": [],
   "recentCids": [
+    "cmxmr69tj0lzoml",
     "a:cmxl3aagjy6xkmk",
     "cmxip6303lre41t",
     "cmxip2vl4wb1a5x",
